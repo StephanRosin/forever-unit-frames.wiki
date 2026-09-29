@@ -11,7 +11,7 @@ The **Bars** tab on each frame's page in `/fuf`. The last column says which fram
 ## Health bar
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Health color</b></td><td></td><td>Class, Reaction, Static color, Gradient by health</td><td>Player, Target, Target of Target, Party: Class; Focus, Pet: Static color</td><td>all</td></tr>
 <tr><td><b>Static health color</b></td><td></td><td>Color</td><td><code>#33bf4d</code></td><td>all</td></tr>
@@ -25,7 +25,7 @@ The **Bars** tab on each frame's page in `/fuf`. The last column says which fram
 ## Textures
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Bar texture</b></td><td></td><td>Texture</td><td>Raid</td><td>all</td></tr>
 <tr><td><b>Background color</b></td><td></td><td>Color</td><td><code>#000000</code>, 60 % opaque</td><td>all</td></tr>
@@ -36,7 +36,7 @@ The **Bars** tab on each frame's page in `/fuf`. The last column says which fram
 ## Absorb shields
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show absorb shields</b></td><td>Over the end of the health bar</td><td>On, Off</td><td>On</td><td>all</td></tr>
 <tr><td><b>Shield position</b></td><td>At the end: also shown at full health</td><td>After the health, At the bar's end</td><td>After the health</td><td>all</td></tr>
@@ -47,7 +47,7 @@ The **Bars** tab on each frame's page in `/fuf`. The last column says which fram
 ## Incoming heals
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show incoming heals</b></td><td></td><td>On, Off</td><td>On</td><td>all</td></tr>
 <tr><td><b>Overheal lane</b></td><td>Shows heals and shields past full health</td><td>On, Off</td><td>Off</td><td>all</td></tr>
@@ -61,7 +61,7 @@ The **Bars** tab on each frame's page in `/fuf`. The last column says which fram
 ## Power colors
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Mana</b></td><td></td><td>Color</td><td><code>#4080ff</code></td><td>all</td></tr>
 <tr><td><b>Rage</b></td><td></td><td>Color</td><td><code>#d93333</code></td><td>all</td></tr>
@@ -73,7 +73,7 @@ The **Bars** tab on each frame's page in `/fuf`. The last column says which fram
 ## Druid mana
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show mana in forms</b></td><td>Bear and cat form: a strip under the power bar</td><td>On, Off</td><td>On</td><td>Player</td></tr>
 <tr><td><b>Strip height</b></td><td></td><td>2 – 20</td><td>4</td><td>Player</td></tr>

@@ -19,7 +19,7 @@ The **Profile** tab (export, import, reset) is explained on the [[Home]] page.
 Button: **Apply to all frames**.
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Font</b></td><td></td><td>Font</td><td>Friz Quadrata</td></tr>
 <tr><td><b>Font size</b></td><td></td><td>6 – 32</td><td>12</td></tr>
@@ -32,7 +32,7 @@ Button: **Apply to all frames**.
 ### Display
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Show secondary name</b></td><td>Surname next to the first name</td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Compact values</b></td><td>1234/1234 instead of 1234 / 1234</td><td>On, Off</td><td>Off</td></tr>
@@ -43,7 +43,7 @@ Button: **Apply to all frames**.
 ### Title row
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Show class icon</b></td><td>Players only, as a round badge on the frame's top right corner</td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Class icon size</b></td><td>Diameter of the badge, ring included</td><td>10 – 48</td><td>30</td></tr>
@@ -57,7 +57,7 @@ Button: **Apply to all frames**.
 ### Bars
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Bar texture</b></td><td></td><td>Texture</td><td>Raid</td></tr>
 <tr><td><b>Background color</b></td><td></td><td>Color</td><td><code>#000000</code>, 60 % opaque</td></tr>
@@ -69,7 +69,7 @@ Button: **Apply to all frames**.
 ### Aura icons
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Border around the icons</b></td><td>Debuffs: shows the dispel type (magic, curse, poison, disease)</td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Border thickness</b></td><td></td><td>1 – 6</td><td>1</td></tr>
@@ -79,7 +79,7 @@ Button: **Apply to all frames**.
 ### Border
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Show border</b></td><td>One ring around the frame and a docked castbar</td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Border style</b></td><td>Gold is shaded and ignores the border color</td><td>Flat, Gold</td><td>Gold</td></tr>
@@ -92,7 +92,7 @@ Button: **Apply to all frames**.
 ### Shadow
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Drop shadow</b></td><td></td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Shadow strength</b></td><td>Opacity in percent</td><td>0 – 100</td><td>16</td></tr>
@@ -103,7 +103,7 @@ Button: **Apply to all frames**.
 ### Shape
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Corner radius</b></td><td>0 = square corners</td><td>0 – 12</td><td>0</td></tr>
 </tbody>
@@ -112,7 +112,7 @@ Button: **Apply to all frames**.
 ### Minimap
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Show minimap button</b></td><td></td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Button position</b></td><td>Degrees around the minimap; drag the button to set it</td><td>0 – 359</td><td>282</td></tr>
@@ -124,7 +124,7 @@ Button: **Apply to all frames**.
 ### Health bar
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Health color</b></td><td></td><td>Class, Reaction, Static color, Gradient by health</td><td>Static color</td></tr>
 <tr><td><b>Static health color</b></td><td></td><td>Color</td><td><code>#33bf4d</code></td></tr>
@@ -137,7 +137,7 @@ Button: **Apply to all frames**.
 ### Absorb shields
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Absorb shield stripes</b></td><td>Under the shield the bar is darkened, its empty part lit</td><td>Color</td><td><code>#ffffff</code>, 65 % opaque</td></tr>
 </tbody>
@@ -146,7 +146,7 @@ Button: **Apply to all frames**.
 ### Target highlight
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Target highlight color</b></td><td></td><td>Color</td><td><code>#ffffff</code>, 90 % opaque</td></tr>
 </tbody>
@@ -155,7 +155,7 @@ Button: **Apply to all frames**.
 ### Incoming heals
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Your heals color</b></td><td></td><td>Color</td><td><code>#4df273</code>, 65 % opaque</td></tr>
 <tr><td><b>Other heals color</b></td><td></td><td>Color</td><td><code>#26a64d</code>, 55 % opaque</td></tr>
@@ -165,7 +165,7 @@ Button: **Apply to all frames**.
 ### Power colors
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Mana</b></td><td></td><td>Color</td><td><code>#4080ff</code></td></tr>
 <tr><td><b>Rage</b></td><td></td><td>Color</td><td><code>#d93333</code></td></tr>
@@ -179,7 +179,7 @@ Button: **Apply to all frames**.
 ### Combat icon
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Combat icon animation</b></td><td>Duel: clashing swords. Burst: springs in. Pulse: breathes</td><td>Off, Burst, Pulse, Duel (clashing swords)</td><td>Duel (clashing swords)</td></tr>
 </tbody>
@@ -188,7 +188,7 @@ Button: **Apply to all frames**.
 ### Range
 
 <table>
-<thead><tr><th width="190">Option</th><th width="350">What it does</th><th width="190">Choices</th><th width="160">Default</th></tr></thead>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Opacity out of range (%)</b></td><td></td><td>0 – 100</td><td>70</td></tr>
 <tr><td><b>Friends: measure by</b></td><td></td><td>Automatic (spell), Spell, Yards, Off</td><td>Yards</td></tr>

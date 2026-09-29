@@ -11,7 +11,7 @@ The **Group** tab on each frame's page in `/fuf`. The last column says which fra
 ## Party layout
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Orientation</b></td><td></td><td>Vertical, Horizontal</td><td>Vertical</td><td>Party</td></tr>
 <tr><td><b>Spacing</b></td><td></td><td>0 – 60</td><td>25</td><td>Party</td></tr>
@@ -24,7 +24,7 @@ The **Group** tab on each frame's page in `/fuf`. The last column says which fra
 ## Pets
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show pets</b></td><td>A small frame for each member's pet</td><td>On, Off</td><td>On</td><td>Party</td></tr>
 <tr><td><b>Pet layout</b></td><td>Beside: each pet next to its member (not your own pet)</td><td>List below the group, Beside the owner</td><td>List below the group</td><td>Party</td></tr>
@@ -40,7 +40,7 @@ The **Group** tab on each frame's page in `/fuf`. The last column says which fra
 ## Pet auras
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Buffs and debuffs</b></td><td>Uses the party frame's buff and debuff settings</td><td>On, Off</td><td>On</td><td>Party</td></tr>
 <tr><td><b>Aura icon size</b></td><td></td><td>8 – 40</td><td>14</td><td>Party</td></tr>
@@ -54,7 +54,7 @@ The **Group** tab on each frame's page in `/fuf`. The last column says which fra
 ## Targets
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show their targets</b></td><td>A small frame beside each member with what it has targeted</td><td>On, Off</td><td>Off</td><td>Party</td></tr>
 <tr><td><b>Side</b></td><td></td><td>Right, Left, Above, Below</td><td>Right</td><td>Party</td></tr>

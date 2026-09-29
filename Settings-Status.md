@@ -11,7 +11,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Status icons
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show combat icon</b></td><td>Crossed swords while you are in combat</td><td>On, Off</td><td>On</td><td>Player</td></tr>
 <tr><td><b>Show resting icon</b></td><td>While you rest in an inn or a city</td><td>On, Off</td><td>On</td><td>Player</td></tr>
@@ -26,7 +26,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Combat icon
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show combat icon</b></td><td>Crossed swords while the unit is in combat</td><td>On, Off</td><td>Off</td><td>Target, Target of Target, Focus, Party</td></tr>
 <tr><td><b>Combat icon animation</b></td><td>Duel: clashing swords. Burst: springs in. Pulse: breathes</td><td>Off, Burst, Pulse, Duel (clashing swords)</td><td>Duel (clashing swords)</td><td>Player, Target, Target of Target, Focus, Party</td></tr>
@@ -41,7 +41,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## PvP icon
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show PvP icon</b></td><td>The faction crest while a player is flagged for PvP</td><td>On, Off</td><td>Player, Target: On; Target of Target, Focus, Party: Off</td><td>Player, Target, Target of Target, Focus, Party</td></tr>
 <tr><td><b>Icon size</b></td><td></td><td>8 – 48</td><td>Player: 25; Target, Target of Target, Focus, Party: 24</td><td>Player, Target, Target of Target, Focus, Party</td></tr>
@@ -55,7 +55,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Raid target marker
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show raid target marker</b></td><td>Skull, cross, star and the other raid target icons</td><td>On, Off</td><td>On</td><td>all</td></tr>
 <tr><td><b>Icon size</b></td><td></td><td>8 – 64</td><td>Player, Target, Focus, Party: 20; Target of Target, Pet: 16</td><td>all</td></tr>
@@ -69,7 +69,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Group icons
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Leader and assistant</b></td><td>The group's leader (or guide) and assistants</td><td>On, Off</td><td>On</td><td>Player, Party</td></tr>
 <tr><td><b>Ready check</b></td><td>Waiting, ready or not ready; stays a few seconds after the check</td><td>On, Off</td><td>On</td><td>Player, Party</td></tr>
@@ -85,7 +85,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Combo points
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show combo points</b></td><td></td><td>On, Off</td><td>On</td><td>Target</td></tr>
 <tr><td><b>Hide when empty</b></td><td>Only shown while you have points</td><td>On, Off</td><td>On</td><td>Target</td></tr>
@@ -103,7 +103,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Threat
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Threat glow</b></td><td>Player, party, pet: the unit's own threat. Target, focus: your threat on it</td><td>On, Off</td><td>Player, Party: On; Target, Target of Target, Focus, Pet: Off</td><td>all</td></tr>
 </tbody>
@@ -112,7 +112,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Target highlight
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Highlight your target</b></td><td>The party member you have targeted</td><td>On, Off</td><td>On</td><td>Party</td></tr>
 <tr><td><b>Target highlight color</b></td><td></td><td>Color</td><td><code>#ffffff</code>, 90 % opaque</td><td>Party</td></tr>
@@ -123,7 +123,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Dispellable debuffs
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Tint the border</b></td><td>In the debuff's color while it carries one you can dispel</td><td>On, Off</td><td>On</td><td>Player, Party</td></tr>
 </tbody>
@@ -132,7 +132,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Range
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Fade when out of range</b></td><td>Measured as set in General &gt; Status &gt; Range</td><td>On, Off</td><td>On</td><td>Target, Target of Target, Focus, Pet, Party</td></tr>
 <tr><td><b>Opacity out of range (%)</b></td><td></td><td>0 – 100</td><td>70</td><td>Target, Target of Target, Focus, Pet, Party</td></tr>
@@ -142,7 +142,7 @@ The **Status** tab on each frame's page in `/fuf`. The last column says which fr
 ## Out of combat
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Fade out of combat</b></td><td>While idle: no combat, no cast, full health</td><td>On, Off</td><td>Off</td><td>Player</td></tr>
 <tr><td><b>Opacity when faded (%)</b></td><td></td><td>0 – 100</td><td>0</td><td>Player</td></tr>

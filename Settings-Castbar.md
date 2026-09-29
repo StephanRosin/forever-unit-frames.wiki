@@ -11,7 +11,7 @@ The **Castbar** tab on each frame's page in `/fuf`. The last column says which f
 ## Castbar
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show castbar</b></td><td></td><td>On, Off</td><td>On</td><td>Player, Target, Target of Target, Focus, Party</td></tr>
 <tr><td><b>Always show</b></td><td>Keep an empty bar while nothing is cast</td><td>On, Off</td><td>Player, Target, Party: On; Target of Target, Focus: Off</td><td>Player, Target, Target of Target, Focus, Party</td></tr>
@@ -25,7 +25,7 @@ The **Castbar** tab on each frame's page in `/fuf`. The last column says which f
 ## Shown on the bar
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Spell icon</b></td><td></td><td>On, Off</td><td>On</td><td>Player, Target, Target of Target, Focus, Party</td></tr>
 <tr><td><b>Spell name</b></td><td></td><td>On, Off</td><td>On</td><td>Player, Target, Target of Target, Focus, Party</td></tr>
@@ -36,7 +36,7 @@ The **Castbar** tab on each frame's page in `/fuf`. The last column says which f
 ## Detached position
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Detached X</b></td><td>Used when detached</td><td>-4000 – 4000</td><td>Player: -4; Target: 366; Target of Target: 480; Focus: -300</td><td>Player, Target, Target of Target, Focus</td></tr>
 <tr><td><b>Detached Y</b></td><td>Used when detached</td><td>-4000 – 4000</td><td>Player: -160; Target, Target of Target: -300; Focus: -170</td><td>Player, Target, Target of Target, Focus</td></tr>
@@ -46,7 +46,7 @@ The **Castbar** tab on each frame's page in `/fuf`. The last column says which f
 ## Threat bar
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Threat bar below the castbar</b></td><td>Your threat on your target. Keeps a docked castbar's place</td><td>On, Off</td><td>Off</td><td>Player</td></tr>
 <tr><td><b>Height</b></td><td></td><td>6 – 30</td><td>12</td><td>Player</td></tr>

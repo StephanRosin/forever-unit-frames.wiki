@@ -11,7 +11,7 @@ The **Text** tab on each frame's page in `/fuf`. The last column says which fram
 ## Title row
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Title row text</b></td><td>Level, class and race: e.g. 60 Mage Gnome, or 60 Humanoid</td><td>None, Name, Level and name, Level, Current, Current / max, Percent, Deficit, Level, class and race</td><td>Player, Target, Party: Level and name; Target of Target, Focus, Pet: Name</td><td>all</td></tr>
 <tr><td><b>Title text color</b></td><td></td><td>Class (players), Reaction, White</td><td>Class (players)</td><td>all</td></tr>
@@ -27,7 +27,7 @@ The **Text** tab on each frame's page in `/fuf`. The last column says which fram
 ## Health bar text
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Health bar, left text</b></td><td>Level, class and race: e.g. 60 Mage Gnome, or 60 Humanoid</td><td>None, Name, Level and name, Level, Current, Current / max, Percent, Deficit, Level, class and race</td><td>Player, Target, Party: Current / max; Target of Target, Pet: Name; Focus: None</td><td>all</td></tr>
 <tr><td><b>Health bar, right text</b></td><td>Level, class and race: e.g. 60 Mage Gnome, or 60 Humanoid</td><td>None, Name, Level and name, Level, Current, Current / max, Percent, Deficit, Level, class and race</td><td>Player, Target, Focus, Party: Percent; Target of Target, Pet: None</td><td>all</td></tr>
@@ -37,7 +37,7 @@ The **Text** tab on each frame's page in `/fuf`. The last column says which fram
 ## Power bar text
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Power bar, left text</b></td><td>Level, class and race: e.g. 60 Mage Gnome, or 60 Humanoid</td><td>None, Name, Level and name, Level, Current, Current / max, Percent, Deficit, Level, class and race</td><td>Player, Target, Party: Current / max; Target of Target, Focus, Pet: None</td><td>all</td></tr>
 <tr><td><b>Power bar, right text</b></td><td>Level, class and race: e.g. 60 Mage Gnome, or 60 Humanoid</td><td>None, Name, Level and name, Level, Current, Current / max, Percent, Deficit, Level, class and race</td><td>Player, Target, Party: Percent; Target of Target, Focus, Pet: None</td><td>all</td></tr>
@@ -47,7 +47,7 @@ The **Text** tab on each frame's page in `/fuf`. The last column says which fram
 ## Display
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Level color</b></td><td>Red, orange, yellow, green, grey against your level</td><td>Text color, By difficulty</td><td>Text color</td><td>all</td></tr>
 <tr><td><b>Name color in bar texts</b></td><td>Only names on the health or power bar; the title row has its own</td><td>White, Class, Reaction</td><td>White</td><td>all</td></tr>
@@ -60,7 +60,7 @@ The **Text** tab on each frame's page in `/fuf`. The last column says which fram
 ## Font
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Font</b></td><td></td><td>Font</td><td>Friz Quadrata</td><td>all</td></tr>
 <tr><td><b>Font size</b></td><td></td><td>6 – 32</td><td>12</td><td>all</td></tr>

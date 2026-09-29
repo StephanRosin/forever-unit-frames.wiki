@@ -11,7 +11,7 @@ The **Auras** tab on each frame's page in `/fuf`. The last column says which fra
 ## Aura icons
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Border around the icons</b></td><td>Debuffs: shows the dispel type (magic, curse, poison, disease)</td><td>On, Off</td><td>On</td><td>all</td></tr>
 <tr><td><b>Border thickness</b></td><td></td><td>1 – 6</td><td>1</td><td>all</td></tr>
@@ -21,7 +21,7 @@ The **Auras** tab on each frame's page in `/fuf`. The last column says which fra
 ## Buffs
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show buffs</b></td><td></td><td>On, Off</td><td>Player, Target, Focus, Party: On; Target of Target, Pet: Off</td><td>all</td></tr>
 <tr><td><b>Weapon enchants</b></td><td>Poisons, stones, Rockbiter Weapon and the like, before the buffs</td><td>On, Off</td><td>On</td><td>Player</td></tr>
@@ -52,7 +52,7 @@ The **Auras** tab on each frame's page in `/fuf`. The last column says which fra
 ## Debuffs
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show debuffs</b></td><td></td><td>On, Off</td><td>Player, Target, Focus, Pet, Party: On; Target of Target: Off</td><td>all</td></tr>
 <tr><td><b>Only mine</b></td><td>Cast by you or your pet</td><td>On, Off</td><td>Off</td><td>all</td></tr>
@@ -78,7 +78,7 @@ The **Auras** tab on each frame's page in `/fuf`. The last column says which fra
 ## Dispellable debuffs
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show separately</b></td><td>Debuffs you can dispel, in their own place and size</td><td>On, Off</td><td>Off</td><td>Party</td></tr>
 <tr><td><b>Show time left</b></td><td></td><td>On, Off</td><td>On</td><td>Party</td></tr>
@@ -99,7 +99,7 @@ The **Auras** tab on each frame's page in `/fuf`. The last column says which fra
 ## Totems
 
 <table>
-<thead><tr><th width="170">Option</th><th width="280">What it does</th><th width="160">Choices</th><th width="150">Default</th><th width="130">Frames</th></tr></thead>
+<thead><tr><th align="left" width="170">Option</th><th align="left" width="280">What it does</th><th align="left" width="160">Choices</th><th align="left" width="150">Default</th><th align="left" width="130">Frames</th></tr></thead>
 <tbody>
 <tr><td><b>Show totems</b></td><td>Shown while a totem is out; right-click one to destroy it</td><td>On, Off</td><td>On</td><td>Player</td></tr>
 <tr><td><b>Icon size</b></td><td></td><td>12 – 64</td><td>24</td><td>Player</td></tr>
