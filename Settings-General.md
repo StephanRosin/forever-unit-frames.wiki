@@ -8,8 +8,8 @@ The **Profile** tab's export, import and reset are explained on the [[Home]] pag
 
 **On this page:**
 
-- **[Frames](#frames):** [Which frames are shown](#which-frames-are-shown)
-- **[Appearance](#appearance):** [Font](#font) · [Presentation](#presentation) · [Title row](#title-row) · [Aura icons](#aura-icons) · [Border and corners](#border-and-corners) · [Shadow](#shadow)
+- **[Frames](#frames):** [Which frames are shown](#which-frames-are-shown) · [Click-casting](#click-casting)
+- **[Appearance](#appearance):** [Font](#font) · [Presentation](#presentation) · [Title row](#title-row) · [Aura icons](#aura-icons) · [Hidden auras](#hidden-auras) · [Border and corners](#border-and-corners) · [Shadow](#shadow)
 - **[Bars](#bars):** [Health bar](#health-bar) · [Textures](#textures) · [Absorb shields](#absorb-shields) · [Incoming heals](#incoming-heals) · [Power colors](#power-colors)
 - **[Status](#status):** [Combat icon](#combat-icon) · [Highlights](#highlights) · [Range](#range)
 - **[Profile](#profile):** [Minimap button](#minimap-button)
@@ -24,6 +24,19 @@ Below **Use unit frames**, one switch per frame: the frame's own, as on its page
 <thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Use unit frames</b></td><td>Off: none shown; /reload brings back Blizzard's</td><td>On, Off</td><td>On</td></tr>
+</tbody>
+</table>
+
+### Click-casting
+
+The raid window's click-casting bindings (`/fuf raid` > General > Click-casting) on this frame: one switch on General for every unit frame, each frame can differ on its Layout tab. Works while the raid frames are off. With the default bindings nothing changes (left click targets, right click opens the menu).
+
+Button: **Edit bindings…** (opens the raid window's click-casting tab).
+
+<table>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
+<tbody>
+<tr><td><b>Click-casting</b></td><td>Clicks use the raid window's bindings</td><td>On, Off</td><td>On</td></tr>
 </tbody>
 </table>
 
@@ -63,8 +76,8 @@ Button: **Apply to all frames**.
 <tr><td><b>AFK/DND badge</b></td><td>Gold AFK or red DND badge after the name</td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Show class icon</b></td><td>Players only, as a round badge on the frame's top right corner</td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Class icon size</b></td><td>Diameter of the badge, ring included</td><td>10 – 48</td><td>30</td></tr>
-<tr><td><b>Class icon X</b></td><td>Badge center from the frame's right edge; negative moves it inside</td><td>-64 – 64</td><td>-6</td></tr>
-<tr><td><b>Class icon Y</b></td><td>Badge center from the frame's top edge; positive moves it up</td><td>-64 – 64</td><td>-9</td></tr>
+<tr><td><b>Class icon X</b></td><td>Badge center from the frame's right edge; negative moves it inside</td><td>-64 – 64</td><td>-3</td></tr>
+<tr><td><b>Class icon Y</b></td><td>Badge center from the frame's top edge; positive moves it up</td><td>-64 – 64</td><td>-7</td></tr>
 <tr><td><b>Badge ring</b></td><td>Ring thickness around the icon; 0 = no ring</td><td>0 – 4</td><td>2</td></tr>
 <tr><td><b>Badge ring color</b></td><td>Color of the badge's ring</td><td>Color</td><td><code>#c7c7cc</code></td></tr>
 </tbody>
@@ -77,6 +90,17 @@ Button: **Apply to all frames**.
 <tbody>
 <tr><td><b>Border around the icons</b></td><td>Debuffs: shows the dispel type (magic, curse, poison, disease)</td><td>On, Off</td><td>On</td></tr>
 <tr><td><b>Border thickness</b></td><td></td><td>1 – 6</td><td>1</td></tr>
+</tbody>
+</table>
+
+### Hidden auras
+
+Auras hidden by spell, such as a campfire or a food buff: the list under General > Appearance hides them on every frame and raid cell, each frame's own list on that frame (both apply; each raid size has one too, on the raid window's Debuffs tab). Type spell IDs or names (several, separated by commas) and press Enter; a name adds the ranks in your spell book and the game's own spell of that name, other ranks go in by ID. Up to 100 spells per list. Faster: **Shift + right-click** on a frame's auras lists that row's auras the game lets you hide on that unit, out of combat; pick one to hide it on that frame (**Shift + Ctrl**: everywhere). With nothing to offer the chat says why; a Shift (or Ctrl + Shift) right-click bound to click-casting casts instead. `/fuf auras undo` takes the last one back. The game decides where a spell can be hidden: buffs on you, your group, pets and other friendly units; debuffs only on enemies, except spells the game never keeps secret (those everywhere). The list marks entries that will not hide everywhere on its frames.
+
+<table>
+<thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
+<tbody>
+<tr><td><b>Hidden auras (everywhere)</b></td><td>On every frame and raid cell</td><td>Spell IDs or names, up to 100 spells</td><td>(none)</td></tr>
 </tbody>
 </table>
 
@@ -206,7 +230,7 @@ Button: **Apply to all frames**.
 <thead><tr><th align="left" width="190">Option</th><th align="left" width="350">What it does</th><th align="left" width="190">Choices</th><th align="left" width="160">Default</th></tr></thead>
 <tbody>
 <tr><td><b>Show the button</b></td><td></td><td>On, Off</td><td>On</td></tr>
-<tr><td><b>Button position</b></td><td>Degrees around the minimap; or drag it</td><td>0 – 359</td><td>282</td></tr>
+<tr><td><b>Button position</b></td><td>Degrees around the minimap; or drag it</td><td>0 – 359</td><td>27</td></tr>
 </tbody>
 </table>
 

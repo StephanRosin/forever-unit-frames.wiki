@@ -17,7 +17,8 @@ Source: [GitHub](https://github.com/StephanRosin/forever-unit-frames)
 - **General > Frames** lists every frame with a switch, to turn frames on or off at a glance.
 - **Test mode** (button at the bottom of the window) shows every frame with sample values: auras,
   casts, a full party, and every indicator you have switched on, so you can set everything up
-  without a target or a group.
+  without a target or a group. It covers the unit frames only; the raid frames have a test mode of
+  their own (below).
 - **Moving frames:** *Unlock frames* at the bottom of the window (or `/fuf unlock`), drag them,
   then *Lock frames* (or `/fuf lock`). Exact positions are on each frame's **Layout** tab. This
   moves the unit frames; the raid panel has its own *Unlock frames* in the raid window.
@@ -38,7 +39,8 @@ Source: [GitHub](https://github.com/StephanRosin/forever-unit-frames)
 - **Unlock frames** in the raid window lets you drag the raid panels and the raid tools bar (only these;
   `/fuf lock` locks them too). **Test mode** in the raid window shows a pretend raid of the size you edit, at
   that size's place, with every option you switched on, and pretend players in the special panels you switched
-  on; closing the window or entering combat ends it.
+  on; closing the window or entering combat ends it. It covers the raid frames only (the panels, the raid
+  tools bar and the buff watch window); the unit frames keep their own test mode.
 - **Special panels** (the **Special panels** tab) show the raid's main tanks (on by default) and main assists, your own
   lists of tanks and of favorites, and the raid's pets, each in a panel of its own with its own place per
   raid size. Players stay in their group as well. Right-click a cell to put a player on your tanks or your
@@ -51,8 +53,9 @@ Source: [GitHub](https://github.com/StephanRosin/forever-unit-frames)
 - The **raid tools bar** (the **Tools** tab) takes the place of Blizzard's raid manager: raid target icons and
   the last ready check for everyone; starting a ready check, a role poll and world markers for the leader and
   assistants; everyone an assistant, party to raid and back and the loot method for the leader. It sits behind
-  a handle on the right edge of the raid panel (click it to fold the bar out), or free where you drag it. It
-  folds out and in, and follows changes of who leads, only out of combat.
+  a handle on the right edge of the raid panel, or free where you drag it, with the handle on its left edge.
+  Click the handle, type `/fuf tools` or right-click the raid minimap button to fold the bar out or in. It
+  folds and follows changes of who leads only out of combat (a fold asked for in combat comes after it).
 - The **Profiles** tab (beside the sizes) starts with the role templates, the looks and the setup wizard's
   button (see [[Templates|Raid-Templates]]). Below them it keeps your own profiles (all three sizes or one, under a
   name, for every character of your account), copies one size onto another (everything, or without layout and sizes)
@@ -76,6 +79,7 @@ Source: [GitHub](https://github.com/StephanRosin/forever-unit-frames)
 | `/fuf raid` | Opens the raid frames' options |
 | `/fuf raid off`, `/fuf raid on` | Switches the raid frames off (then `/reload`) or on, without the window |
 | `/fuf news` | Shows what's new in this version (shown once by itself after an update) |
+| `/fuf tools` | Folds the raid tools bar out or in |
 | `/fuf unlock`, `/fuf lock` | Lets you drag the unit frames, and locks them (and the raid panel) again |
 | `/fuf status` | Prints the client version and where the settings came from |
 | `/fuf reset <frame\|all>` | Resets one frame (player, target, targettarget, pet, focus, party) or everything |
