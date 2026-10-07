@@ -29,7 +29,7 @@ time. Blizzard's own frames have the same limit.
 ### Where did an option go?
 
 Each settings page lists every option with its place: tab, then section. For example *Name color in
-bar texts* is on [[Text|Settings-Text]] > *Display*. The page names match the tabs in `/fuf`, and the
+bar texts* is on [[Text|Settings-Text]] > *Presentation*. The page names match the tabs in `/fuf`, and the
 sidebar on the right lists them all.
 
 ### How do I get my frames back in place after a mistake?
@@ -43,7 +43,28 @@ a copy.
 Blizzard's player, target, focus, pet and party frames are hidden while ours are on. To use
 Blizzard's frame for one of them, switch ours off on its **Layout** tab (*Enabled*) and `/reload`.
 
+### A player I put on my tanks or favorites does not show
+
+The panels change their lists only out of combat: someone added during a fight shows after it. The
+name has to be written as the game writes it in your group (upper and lower case of the name do not
+matter: "bob" becomes "Bob"); only a player from another realm as *Name-Realm*, the realm spelled as
+the game spells it. Right-clicking the player's cell puts the name there for you. And the panel itself has
+to be switched on for the raid size you are in (**Special panels** tab).
+
+### Where is Blizzard's raid manager?
+
+It is hidden with Blizzard's raid frames. The raid tools bar (**Tools** tab of `/fuf raid`) does its
+work: the handle on the right edge of the raid panel folds it out. Tools only the leader and
+assistants may use show for them only.
+
+### Lua error in a raid?
+
+Type `/fuf raid off` and then `/reload`: our raid frames are off, none of their code runs, and
+Blizzard's raid frames are back. `/fuf raid on` switches them on again. Please report the error (below).
+
 ### I found a bug or have an idea
 
-Comments on CurseForge or an issue on GitHub. The more exact the better: which frame, which tab and
-setting, what you expected, and other addons involved.
+**Reporting bugs:** write to **foreverwowui@gmail.com** (the address is also at the bottom of the
+What's New window, `/fuf news`), comment on CurseForge or open an issue on GitHub. The more exact the
+better: which frame, which tab and setting, what you expected, the Lua error's text, and other addons
+involved.
